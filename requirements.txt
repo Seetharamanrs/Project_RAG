@@ -1,0 +1,13 @@
+langchain
+langchain-core
+langchain-community
+langchain-openai
+sentence-transformers
+chromadb
+scikit-learn
+faiss-cpu
+streamlit
+openai
+pypdf
+pymupdf
+python-dotenv
